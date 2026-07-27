@@ -1,0 +1,10 @@
+{
+  "Data Scientist": ["AI Research Labs", "Tech Giants (FAANG)", "Fintech Startups", "Healthcare Analytics"],
+  "Machine Learning Engineer": ["Self-Driving Car Companies", "Tech Giants (FAANG)", "AI Startups"],
+  "Data Analyst": ["E-Commerce Platforms", "Consulting Firms", "Financial Institutions", "Marketing Agencies"],
+  "Software Engineer": ["SaaS Companies", "Tech Giants (FAANG)", "Startups", "Enterprise Software"],
+  "Product Manager": ["B2B SaaS Companies", "Consumer Tech", "Startups"],
+  "UX Designer": ["Digital Agencies", "Tech Giants (FAANG)", "Product Design Firms"],
+  "DevOps Engineer": ["Cloud Service Providers", "Enterprise Tech", "Fintech"],
+  "Default": ["Technology Companies", "Startups", "Consulting Firms"]
+}
